@@ -1,0 +1,29 @@
+.blue{
+    color:aqua;
+}
+.green{
+    color: green;
+}
+.yellow{
+    color: yellow;
+}
+.purple{
+    color: purple;
+}
+.red{
+    color: red;
+}
+.back{
+    background-color: black;
+    width: 40%;
+    height: 50%;
+    text-align: center;
+
+}
+.o{
+    width: 56px;
+    border-color:green ;
+}
+.c{
+    color: aliceblue;
+}
